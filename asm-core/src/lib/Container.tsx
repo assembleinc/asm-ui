@@ -1,6 +1,6 @@
 "use client";
 
-import { useMediaQuery } from '@assemble-inc/util';
+import { useMediaQuery } from '@assemble-inc/hooks';
 import classNames from 'classnames';
 
 export type ContainerProps = {

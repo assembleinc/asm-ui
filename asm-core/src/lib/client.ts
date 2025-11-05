@@ -1,5 +1,6 @@
 "use client";
 
+// Export components
 export { Accordion } from "./Accordion";
 export { Alert } from "./Alert";
 export { Button } from "./Button";
@@ -32,3 +33,35 @@ export { Select } from "./forms/Select";
 export { TimePicker } from "./forms/TimePicker";
 export { TimeRange } from "./forms/TimeRange";
 export { TableHeader } from "./table/TableHeader";
+
+// Export types
+export type { AlertProps } from "./Alert";
+export type { ButtonAsButtonProps, ButtonAsAnchorProps, ButtonTypes } from "./Button";
+export type { ContainerProps } from "./Container";
+export type { ErrorFallbackProps } from "./ErrorFallback";
+export type { HeadingTypes } from "./Heading";
+export type { IconProps, SvgProps, IProps } from "./Icon";
+export type { IconLabelPairProps, ImageProps as IconLabelPairImageProps, IconProps as IconLabelPairIconProps } from "./IconLabelPair";
+export type { IframeTypes } from "./Iframe";
+export type { ModalProps } from "./Modal";
+export type { PortalProps } from "./Portal";
+export type { ProgressiveImageProps } from "./ProgressiveImage";
+export type { StarRatingProps } from "./StarRating";
+export type { TextTypes } from "./Text";
+export type { CheckboxProps } from "./forms/Checkbox";
+export type { CurrencyInputProps } from "./forms/CurrencyInput";
+export type { DatePickerProps } from "./forms/DatePicker";
+export type { DateRangeProps } from "./forms/DateRange";
+export type { DateRangeSingleProps } from "./forms/DateRangeSingleCalendar";
+export type { FileUploadProps } from "./forms/FileUpload";
+export type { FormattedNumberProps } from "./forms/FormattedNumberInput";
+export type { ErrorType, InputProps } from "./forms/Input";
+export type { InputWrapperProps } from "./forms/InputWrapper";
+export type { LabelTypes } from "./forms/Label";
+export type { PhoneNumberInputProps } from "./forms/PhoneNumberInput";
+export type { RadioButtonProps } from "./forms/RadioButton";
+export type { Option } from "./forms/RadioButtonGroup";
+export type { SearchInputProps } from "./forms/SearchInput";
+export type { TimePickerProps } from "./forms/TimePicker";
+export type { TimeRangeProps } from "./forms/TimeRange";
+export type { TableHeaderProps } from "./table/TableHeader";

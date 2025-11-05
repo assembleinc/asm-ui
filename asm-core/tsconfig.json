@@ -1,7 +1,11 @@
 {
   "extends": "@assemble-inc/tsconfig",
   "compilerOptions": {
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@assemble-inc/hooks": ["../hooks/dist/index.d.ts"]
+    }
   },
   "include": [
     "src"

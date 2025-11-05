@@ -1,15 +1,22 @@
 {
   "name": "@assemble-inc/core",
-  "version": "0.7.14",
+  "version": "0.8.2",
   "description": "Assemble Component Library",
   "author": "Assemble Frontend Team",
   "license": "MIT",
   "files": [
     "dist"
   ],
-  "main": "./dist/asm-core.umd.js",
+  "main": "./dist/index.js",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
@@ -37,8 +44,9 @@
     }
   },
   "devDependencies": {
-    "@assemble-inc/tsconfig": "^0.1.0",
+    "@assemble-inc/tsconfig": "^0.1.4",
     "@assemble-inc/util": "*",
+    "@assemble-inc/hooks": "*",
     "@changesets/cli": "^2.26.0",
     "@types/node": "^18.14.0",
     "@types/react": "^18.0.28",
