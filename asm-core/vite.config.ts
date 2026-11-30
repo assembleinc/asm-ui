@@ -35,6 +35,9 @@ export default defineConfig({
       entryRoot: 'src/lib',
       include: ['src/lib/**/*'],
       exclude: ['src/lib/**/*.test.*', 'src/lib/**/*.spec.*'],
+      // Without this, the jsx-runtime alias below is rewritten into the .d.ts files
+      // as './react/jsx-runtime.js', a path that does not exist in dist.
+      aliasesExclude: ['react/jsx-runtime'],
     }),
     viteStaticCopy({
       targets: [
